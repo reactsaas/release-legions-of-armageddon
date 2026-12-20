@@ -1,0 +1,26 @@
+1.2 | 20. Dezember 2026
++ Neue Welle 21: Affen mit Lunte. Zündelaffen und Knallnussaffen explodieren, wenn man sie besiegt
+* The Creator hat einen neuen Spruch und eine neue Stimme
+* Der GGO Clan spielt zwei eigene Brettspiele: ein Hafenspiel und ein Inselspiel
+* Der Tiger heißt jetzt Birdie, der Golftiger, und der Adler Kralle, der Skateadler
+* Kommandant Schepperts Truppe ist etwas schwächer
+1.1 | 20. Dezember 2026
++ Neuer Name: Legions of Armageddon, mit eigenem Titelbildschirm
++ Jeder Spieler wählt sein Volk in der Lobby
++ Völker spielen sich unterschiedlich: andere Stärken, Schwächen und Fähigkeiten, der teuerste Kämpfer ist nicht mehr immer der Tank
++ Volkshelden: Jedes Volk kann seinen Anführer einmal bauen, für 1500 Gold und mit eigener Fähigkeit (Taste 7)
++ Auren: manche Einheiten stärken alle um sich herum
++ Supereinheit für jedes Volk: Wer die Goldratte zuerst anklickt, darf sie bauen
++ Event: Die Laggschnecke bremst alle Angriffe in der Nähe
++ Event: Der Armageddon-Kopf spuckt einen von sechs Helden aufs Feld
++ Event: "It's done!" und "It's double done!" schmelzen einen Teil deiner Einheiten, nach der Welle stehen sie wieder
++ Event: Der Pizzabote kommt einmal pro Spiel vor Welle 10
++ Neue Bosse: der Lavakraken in Welle 22 und der Phönix in Welle 24
++ Neue Welle 31: Kommandant Scheppert landet mit seinem Schiff Abendstern und bringt für jede eurer Einheiten einen Soldaten oder Panzer mit. Die sechs Helden kommen jetzt in Welle 32, der GGO Clan in Welle 33
++ König anklicken oder K drücken: alle Werte auf einen Blick
+* Beliebig viele Arbeiter, Höfe müssen nicht mehr ausgebaut werden
+* Dunkelspawn kommt öfter
+* Der letzte Überlebende einer Bossgruppe wird stärker
+* Einkommen wird teurer und die späteren Wellen härter
+* Wellen können nicht mehr hängen bleiben: Nach zweieinhalb Minuten verlieren die letzten Gegner langsam Leben
+* Kein Geräusch mehr, wenn Seelen gutgeschrieben werden
